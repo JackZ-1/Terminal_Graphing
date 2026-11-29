@@ -30,8 +30,7 @@ This program takes a file containing a list of x and y and creates a graph from 
 3. run './graphScript.sh x y' to make graph. The x and y is the length and width of the graph.
 
 ```bash
-git clone https://github.com/you/your-project
-cd Terminal_Graphing
+git clone https://github.com/JackZ-1/Terminal_Graphing
 vim xy.txt
 ./graphScript.sh 10 10
 ```
