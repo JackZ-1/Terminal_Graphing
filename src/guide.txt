@@ -1,0 +1,12 @@
+Usage: ./graphScript [options...]
+ -r <#>        Determines the r in RGB for the color of the output graph.
+ -g <#>        Determines the g in RGB for the color of the output graph.
+ -b <#>        Determines the b in RGB for the color of the output graph.
+ -x <#>        Determines the length of output graph. Note that graph will have double the inputed x
+ -y <#>        Determines the width of output graph. 
+ -m <#>        Scales the graph to a maximun x value.
+ -n <#>        Scales the graph to a maximun y value.
+ -s    	       Prevents the graph from being overwritten.
+ -H 	       Saves the output graph.
+ -z            Reverts the graph to the latest saved graph.
+ -h            Shows this guide.
