@@ -27,7 +27,7 @@ This program takes a file containing a list of x and y and creates a graph from 
 
 1. Clone the repo
 2. Make a xy.txt file. Separate x and y with space. y can not exceed the width defined. x can not exceed twice the length defined. Ex if y=10 x=10, y can not exceed 10 and x can not exceed 20.
-3. run './graphScript.sh <x> <y>' to make graph. <x> and <y> is the length and width of the graph.
+3. run './graphScript.sh x y' to make graph. The x and y is the length and width of the graph.
 
 ```bash
 git clone https://github.com/you/your-project
