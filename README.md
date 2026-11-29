@@ -1,6 +1,6 @@
 # Terminal_Graphing
 
-Creates rough graph of in terminal. 
+Creates rough graph in terminal. 
 
 ## The Problem
 
@@ -28,21 +28,22 @@ This program takes a file containing a list of x and y and creates a graph from 
 1. Clone the repo
 2. Make sure graphScript.sh is executable
 3. Make a xy.txt file. Separate x and y with space. y can not exceed the width defined. x can not exceed twice the length defined. Ex if y=10 x=10, y can not exceed 10 and x can not exceed 20.
-4. run './graphScript.sh x y' to make graph. The x and y is the length and width of the graph.
+4. run './graphScript.sh' to make graph. 
 
 ```bash
 git clone https://github.com/JackZ-1/Terminal_Graphing
 cd Terminal_Graphing
 chmod +x graphScript
 vim xy.txt
-./graphScript.sh 10 10
+./graphScript.sh
 ```
 
 ## Usage
 1. There is also a makefile that show some example graphs
-2. Make sure you have installed. Run make -- version. If you don't have make, follow the install instructions in terminal.
+2. Make sure you have make installed. Run make -- version. If you don't have make, follow the install instructions in terminal.
 3. cd into src, the directory with Makefile
 4. run the follwing make commands to get some example graphs.
+5. You can run ./graphScript.sh -h for usage detail. 
 ```bash
 cd Terminal_Graphing/src
 make -- version
@@ -52,6 +53,7 @@ make linear
 make rainbow
 #Creates a parabola
 make parabola
+./graphScript.sh -h
 ```
 ## Roadmap
 
