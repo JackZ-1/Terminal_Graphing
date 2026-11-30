@@ -55,6 +55,8 @@ make rainbow
 make parabola
 ./graphScript.sh -h
 ```
+## Video Walkthrough
+https://drive.google.com/file/d/11sNCRFtP07CPh7n5Z8rQikdenoBLGkTU/view?usp=sharing
 ## Roadmap
 
 - [✓] Ability to scale graph to differnt size 
